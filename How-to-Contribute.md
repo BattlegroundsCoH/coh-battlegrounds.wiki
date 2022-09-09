@@ -1,4 +1,4 @@
-# Contributing to Company of Heroes 2: Battlegrounds
+# Contributing to CoH2: Battlegrounds
 We want to make contributing to this project as easy and transparent as possible, whether it's:
 * Reporting a bug
 * Proposing new features
