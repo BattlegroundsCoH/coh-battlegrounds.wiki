@@ -6,3 +6,4 @@
   * [For Developers](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#for-developers)
     * [General Workflow](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#general-workflow)
     * [Tuning Pack](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#tuning-pack)
+* [Developer Tools](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Battlegrounds-Console-Tool)
