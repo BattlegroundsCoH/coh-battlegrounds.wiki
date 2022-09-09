@@ -5,4 +5,4 @@
     * [Proposing new features](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#proposing-new-features)
   * [For Developers](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#for-developers)
     * [General Workflow](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#general-workflow)
-    * [Tunning Pack](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#tunning-pack)
+    * [Tuning Pack](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#tuning-pack)
