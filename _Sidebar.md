@@ -1,0 +1,8 @@
+* [Home](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Home)
+* [How to Contribute](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute)
+  * [For Community](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#for-community)
+    * [Reporting a bug](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#reporting-a-bug)
+    * [Proposing new features](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#proposing-new-features)
+  * [For Developers](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#for-developers)
+    * [General Workflow](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#general-workflow)
+    * [Tunning Pack](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#tunning-pack)
