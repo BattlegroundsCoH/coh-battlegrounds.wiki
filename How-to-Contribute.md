@@ -13,6 +13,17 @@ We use GitHub issues to track bugs. Report a bug by [opening a new issue](https:
 We use GitHub issues to track feature request. You can propose a feature by [opening a new issue](https://github.com/JustCodiex/coh2-battlegrounds/issues/new/choose) and selecting **Feature request**.
 
 ## For Developers
-### Submitting a fix
+We recommend these tools: 
+* Visual Studio 2022 (with all .NET packages)
+* GitHub Desktop (you can also use git control in VS22 or the command line)
 
-### Implementing new features
+### General workflow
+1. Fork this repository
+2. Get a local copy of the forked repository
+3. Create a branch with a descriptive name (i.e. readme-typo-fix or new-sov-units)
+4. Make your changes and push them to the forked repository
+5. [Create a pull request](https://github.com/JustCodiex/coh2-battlegrounds/compare) and click **compare across forks**
+6. In the "base branch" drop-down menu, select the branch of the upstream repository you'd like to merge changes into
+7. In the "head fork" drop-down menu, select your fork, then use the "compare branch" drop-down menu to select the branch you made your changes in
+8. Type a title and description for your pull request
+9. Click **Create Pull Request**
