@@ -1,5 +1,7 @@
 * [Home](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Home)
 * [Installation](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Installation)
+* [Game Systems](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Game-Systems)
+* [Gamemodes](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Gamemodes)
 * [How to Contribute](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute)
   * [For Community](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#for-community)
     * [Reporting a bug](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#reporting-a-bug)
