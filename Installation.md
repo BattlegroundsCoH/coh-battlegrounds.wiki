@@ -11,6 +11,6 @@
 4. Set up your lobby to your preference or wait for the host to set the lobby up
 5. Click the _**Start Match**_ button and wait for Company of Heroes 2 to launch (do **NOT** close the Company of Heroes 2: Battlegrounds Mod Launcher)
 6. Recreate your lobby (**All** settings must match to count as valid match)
-7. Make sure your _**Tunning Pack**_ is set to _**CoH2: Battlegrounds**_ and your Win Condition to _**Battlegrounds - Gamemode**_
+7. Make sure your _**Tunning Pack**_ is set to _**CoH2: Battlegrounds**_ and your _**Win Condition**_ to _**Battlegrounds - Gamemode**_
 8. Playout your match
 9. Wait for match analysis
