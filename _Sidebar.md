@@ -1,4 +1,5 @@
 * [Home](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Home)
+* [Installation](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Installation)
 * [How to Contribute](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute)
   * [For Community](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#for-community)
     * [Reporting a bug](https://github.com/JustCodiex/coh2-battlegrounds/wiki/How-to-Contribute#reporting-a-bug)
