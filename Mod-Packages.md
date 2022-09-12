@@ -37,18 +37,19 @@ An overview of all parameters and the meaning is found in the table below:
 | TuningGUID | The mod GUID for the tuning pack (Decides which units are available in a company) | | Mod GUID (16-characters) |
 | GamemodeGUID | The gamemode GUID (leave empty to use Battlegrounds GUID) | x | Mod GUID (16-characters) |
 | AssetGUID | The asset pack GUID associated with the mod package | x | Mod GUID (16-characters) |
-| LocaleFiles | Localisation files used by the packages. | | See [Locale File](https://github.com/JustCodiex/coh2-battlegrounds/blob/beta/main/coh2-battlegrounds/coh2-battlegrounds/bg_common/battlegrounds.mod.package.json) |
-| Gamemodes | The game modes that are available in the mod package. | | See [Gamemode](https://github.com/JustCodiex/coh2-battlegrounds/blob/beta/main/coh2-battlegrounds/coh2-battlegrounds/bg_common/battlegrounds.mod.package.json)|
+| LocaleFiles | Localisation files used by the packages. | | See [Locale File](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Mod-Packages#locale-files) |
+| Gamemodes | The game modes that are available in the mod package. | | See [Gamemode](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Mod-Packages#gamemodes)|
 | CustomOptions | Additional options (values are visible in gamemode scripts) | x | Not Implemented |
-| FactionData | List of faction-specific data. Only existing factions are supported. You *cannot* create custom factions here. | | See [Factions](https://github.com/JustCodiex/coh2-battlegrounds/blob/beta/main/coh2-battlegrounds/coh2-battlegrounds/bg_common/battlegrounds.mod.package.json) |
+| FactionData | List of faction-specific data. Only existing factions are supported. You *cannot* create custom factions here. | | See [Factions](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Mod-Packages#gamemodes) |
 | ParadropUnits | List of units that can be paradropped. | x | Squad Blueprint Name |
 | VerificationUpgrade | The unique name of the upgrade blueprint that is used to verify the correct tuning mod is picked.| | Upgrade Blueprint Name |
-| Towing | Entry for tow settings | | See [Towing](https://github.com/JustCodiex/coh2-battlegrounds/blob/beta/main/coh2-battlegrounds/coh2-battlegrounds/bg_common/battlegrounds.mod.package.json) |
+| Towing | Entry for tow settings | | See [Towing](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Mod-Packages#gamemodes) |
 | AllowSupplySystem | Allow matches to be played with the supply system enabled. | | true/false |
 | AllowWeatherSystem | Allow matches to be played with the weather system enabled. | | true/false |
-| TeamWeaponCaptureSquads | List of capture squads. | x | See [Capture Squads](https://github.com/JustCodiex/coh2-battlegrounds/blob/beta/main/coh2-battlegrounds/coh2-battlegrounds/bg_common/battlegrounds.mod.package.json) |
+| TeamWeaponCaptureSquads | List of capture squads. | x | See [Capture Squads](https://github.com/JustCodiex/coh2-battlegrounds/wiki/Mod-Packages#gamemodes) |
 
 # Locale Files
+The mod launcher is capable of reading Relic's UCS format and needs it to show tuning-pack and wincondition data in the launcher. The launcher is also capable of reading the correct language, given the language file exists; otherwise falling back to English.
 
 # Gamemodes
 
